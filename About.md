@@ -1,3 +1,4 @@
+# Why I made this. #
 
 > It's clear that recursive descent parser will go into infinite loop if
  the non-terminal keeps on expanding into itself.
